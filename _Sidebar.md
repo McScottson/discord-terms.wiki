@@ -1,1 +1,1 @@
-Join the "server!":https://discord.gg/6pExq2s:
+[join the server!](https://discord.gg/6pExq2s)
